@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import CarCard from '../components/CarCard.astro';
+import autos from '../data/autos.json';
+---
+<Base title="Catálogo">
+  <h1>Catálogo</h1>
+  <p>{autos.length} autos disponibles.</p>
+  <div class="grid">
+    {autos.map((auto) => <CarCard auto={auto} />)}
+  </div>
+</Base>

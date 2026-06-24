@@ -1,0 +1,34 @@
+[
+  {
+    "id": "vw-gol-trend-2018",
+    "marca": "Volkswagen",
+    "modelo": "Gol Trend",
+    "anio": 2018,
+    "km": 70000,
+    "precio": 8500000,
+    "moneda": "ARS",
+    "transmision": "Manual",
+    "combustible": "Nafta",
+    "titulo": "Volkswagen Gol Trend 2018",
+    "descripcion": "Único dueño, service al día, muy buen estado general. Ideal primer auto o uso diario.",
+    "permuta": true,
+    "financiacion": true,
+    "fotos": ["/autos/placeholder.svg"]
+  },
+  {
+    "id": "toyota-corolla-2020",
+    "marca": "Toyota",
+    "modelo": "Corolla XEI",
+    "anio": 2020,
+    "km": 45000,
+    "precio": 19500000,
+    "moneda": "ARS",
+    "transmision": "Automática",
+    "combustible": "Nafta",
+    "titulo": "Toyota Corolla XEI 2020",
+    "descripcion": "Impecable, service oficial Toyota, único dueño. Caja automática CVT.",
+    "permuta": true,
+    "financiacion": true,
+    "fotos": ["/autos/placeholder.svg"]
+  }
+]

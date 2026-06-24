@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Build de Astro
+dist/
+.astro/
+
+# Cloudflare
+.wrangler/
+
+# Variables de entorno — NUNCA se versionan (regla dura del proyecto)
+.env
+.env.*
+!.env.example
+
+# Credenciales de servicios del NEGOCIO (Google, Gemini, Twilio)
+*-key.json
+*credentials*.json
+service-account*.json
+
+# n8n — backups locales con datos sensibles
+n8n-workflows/*.local.json
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+// El dashboard real consume /api/dashboard-data (con password).
+// Esta página es el contenedor; los gráficos se montan como isla (data-dashboard).
+---
+<Base title="Dashboard">
+  <h1>Panel del dueño</h1>
+  <p>Acceso privado. Ingresá la contraseña para ver los números.</p>
+  <!-- TODO (data-dashboard): formulario de password + isla React con KPIs y gráficos -->
+  <p><em>Panel en construcción — Fase 1.</em></p>
+</Base>

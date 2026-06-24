@@ -1,0 +1,30 @@
+---
+// Tarjeta de auto reutilizable. Estática (sin JS al cliente).
+interface Auto {
+  id: string;
+  titulo: string;
+  anio: number;
+  km: number;
+  precio: number;
+  moneda: string;
+  transmision?: string;
+  combustible?: string;
+  fotos: string[];
+}
+const { auto } = Astro.props as { auto: Auto };
+const precioFmt = new Intl.NumberFormat('es-AR', {
+  style: 'currency',
+  currency: auto.moneda,
+  maximumFractionDigits: 0,
+}).format(auto.precio);
+---
+<article class="car-card">
+  <img src={auto.fotos[0]} alt={auto.titulo} loading="lazy" width="320" height="200" />
+  <h3>{auto.titulo}</h3>
+  <ul>
+    <li>{auto.anio}</li>
+    <li>{auto.km.toLocaleString('es-AR')} km</li>
+    {auto.transmision && <li>{auto.transmision}</li>}
+  </ul>
+  <p class="precio">{precioFmt}</p>
+</article>

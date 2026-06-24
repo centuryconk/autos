@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import ChatWidget from '../components/ChatWidget.tsx';
+---
+<Base title="Inicio">
+  <section class="hero">
+    <h1>Encontrá tu próximo auto</h1>
+    <p>Mirá el catálogo o preguntanos lo que quieras — te respondemos al instante.</p>
+    <a href="/catalogo">Ver catálogo</a>
+  </section>
+
+  <!-- Isla React: el chat es lo único interactivo de la home -->
+  <ChatWidget client:load />
+</Base>
